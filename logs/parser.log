@@ -1,0 +1,141 @@
+2025-10-03 01:24:58,704 - INFO - ====== WebDriver manager ======
+2025-10-03 01:24:59,358 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 01:24:59,755 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 01:25:00,166 - INFO - Driver [C:\Users\zxc\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-03 01:25:01,304 - INFO - WebDriver успешно настроен
+2025-10-03 01:32:03,939 - INFO - ====== WebDriver manager ======
+2025-10-03 01:32:04,635 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 01:32:05,025 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 01:32:05,425 - INFO - Driver [C:\Users\zxc\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-03 01:32:06,469 - INFO - WebDriver успешно настроен
+2025-10-03 01:32:06,470 - WARNING - Ошибка загрузки кэша: Ran out of input
+2025-10-03 01:32:06,470 - INFO - Начинаем парсинг новых данных...
+2025-10-03 01:32:06,470 - INFO - Переход в раздел футбола...
+2025-10-03 01:32:09,696 - INFO - Успешный переход в раздел футбола
+2025-10-03 01:32:09,697 - INFO - Раскрытие списка лиг...
+2025-10-03 01:32:11,893 - INFO - HTML сохранен в data/html/debug_page.html
+2025-10-03 01:32:12,003 - INFO - Поиск событий для лиги: Англия. Премьер-Лига
+2025-10-03 01:32:12,008 - INFO - Найдена лига: Англия. Премьер-Лига
+2025-10-03 01:32:12,032 - INFO - Извлечено 64 событий для Англия. Премьер-Лига
+2025-10-03 01:32:12,032 - INFO - Поиск событий для лиги: Испания. Примера Дивизион
+2025-10-03 01:32:12,038 - INFO - Всего извлечено 64 событий
+2025-10-03 01:32:12,040 - INFO - Данные сохранены в data/json/football_events_20251003_013212.json
+2025-10-03 01:32:12,055 - INFO - Данные сохранены в data/csv/football_events_20251003_013212.csv
+2025-10-03 01:32:14,149 - INFO - WebDriver закрыт
+2025-10-03 05:12:40,428 - INFO - ====== WebDriver manager ======
+2025-10-03 05:12:41,160 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:12:41,590 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:12:41,952 - INFO - Driver [C:\Users\zxc\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-03 05:12:43,005 - INFO - WebDriver успешно настроен
+2025-10-03 05:12:43,005 - INFO - Начинаем парсинг новых данных...
+2025-10-03 05:12:43,005 - INFO - Переход в раздел футбола...
+2025-10-03 05:12:46,257 - INFO - Успешный переход в раздел футбола
+2025-10-03 05:12:46,258 - INFO - Раскрытие списка лиг...
+2025-10-03 05:12:48,357 - INFO - HTML сохранен в data/html/debug_page.html
+2025-10-03 05:12:48,468 - INFO - Поиск событий для лиги: Англия. Премьер-Лига
+2025-10-03 05:12:48,473 - INFO - Найдена лига: Англия. Премьер-Лига
+2025-10-03 05:12:48,498 - INFO - Извлечено 64 событий для Англия. Премьер-Лига
+2025-10-03 05:12:48,498 - INFO - Поиск событий для лиги: Испания. Примера Дивизион
+2025-10-03 05:12:48,504 - INFO - Всего извлечено 64 событий
+2025-10-03 05:12:48,507 - INFO - Данные сохранены в data/json/football_events_20251003_051248.json
+2025-10-03 05:12:48,508 - INFO - Данные сохранены в data/csv/football_events_20251003_051248.csv
+2025-10-03 05:12:50,604 - INFO - WebDriver закрыт
+2025-10-03 05:25:37,226 - INFO - ====== WebDriver manager ======
+2025-10-03 05:25:38,087 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:25:38,472 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:25:39,950 - INFO - Driver [C:\Users\zxc\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-03 05:25:41,019 - INFO - WebDriver успешно настроен
+2025-10-03 05:25:41,019 - INFO - Используем данные из кэша
+2025-10-03 05:25:41,022 - INFO - Данные сохранены в data/json/football_events_20251003_052541.json
+2025-10-03 05:25:41,022 - ERROR - Ошибка сохранения CSV: string indices must be integers, not 'str'
+2025-10-03 05:25:43,108 - INFO - WebDriver закрыт
+2025-10-03 05:30:05,273 - INFO - ====== WebDriver manager ======
+2025-10-03 05:30:05,912 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:30:06,279 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:30:06,638 - INFO - Driver [C:\Users\zxc\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-03 05:30:07,723 - INFO - WebDriver успешно настроен
+2025-10-03 05:30:07,723 - INFO - Начинаем парсинг новых данных...
+2025-10-03 05:30:07,723 - INFO - Переход в раздел футбола...
+2025-10-03 05:30:12,968 - INFO - Успешный переход в раздел футбола
+2025-10-03 05:30:12,968 - INFO - Раскрытие списка лиг...
+2025-10-03 05:30:19,597 - INFO - Раскрытие лиг завершено
+2025-10-03 05:30:19,630 - INFO - HTML сохранен в data/html/debug_page.html
+2025-10-03 05:30:19,740 - INFO - Поиск событий для лиги: Англия. Премьер-Лига
+2025-10-03 05:30:19,744 - INFO - Найдена лига: Англия. Премьер-Лига
+2025-10-03 05:30:19,749 - INFO - Извлечено 0 событий для Англия. Премьер-Лига
+2025-10-03 05:30:19,749 - INFO - Поиск событий для лиги: Испания. Примера Дивизион
+2025-10-03 05:30:19,753 - INFO - Извлечено 0 событий для Испания. Примера Дивизион
+2025-10-03 05:30:19,753 - INFO - После удаления дубликатов: 0 уникальных событий
+2025-10-03 05:30:19,754 - INFO - Кэш сохранен, ключи: ['football_20251003_05']
+2025-10-03 05:30:19,754 - INFO - Всего извлечено 0 уникальных событий
+2025-10-03 05:30:21,869 - INFO - WebDriver закрыт
+2025-10-03 05:36:18,396 - INFO - ====== WebDriver manager ======
+2025-10-03 05:36:19,160 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:36:19,538 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-03 05:36:19,914 - INFO - Driver [C:\Users\zxc\.wdm\drivers\chromedriver\win64\140.0.7339.207\chromedriver-win32/chromedriver.exe] found in cache
+2025-10-03 05:36:21,029 - INFO - WebDriver успешно настроен
+2025-10-03 05:36:21,030 - INFO - Начинаем парсинг новых данных...
+2025-10-03 05:36:21,030 - INFO - Переход в раздел футбола...
+2025-10-03 05:36:29,307 - INFO - Успешный переход в раздел футбола
+2025-10-03 05:36:29,307 - INFO - Раскрытие списка лиг...
+2025-10-03 05:36:32,321 - INFO - Найдено кнопок раскрытия (//div[contains(@class, 'expander')]): 0
+2025-10-03 05:36:32,330 - INFO - Найдено кнопок раскрытия (//div[contains(@class, 'chevron')]): 0
+2025-10-03 05:36:32,342 - INFO - Найдено кнопок раскрытия (//*[contains(@class, 'filter-component-expander')]): 46
+2025-10-03 05:36:36,672 - INFO - Найдено кнопок раскрытия (//*[contains(@class, 'table-component-expander')]): 34
+2025-10-03 05:36:45,116 - INFO - Раскрытие лиг завершено
+2025-10-03 05:36:45,163 - INFO - HTML сохранен в data/html/debug_page.html
+2025-10-03 05:36:45,273 - INFO - Поиск событий для лиги: Англия. Премьер-Лига
+2025-10-03 05:36:45,284 - INFO - Найдена лига: Англия. Премьер-Лига
+2025-10-03 05:36:45,285 - INFO - Извлечено 0 событий для Англия. Премьер-Лига
+2025-10-03 05:36:45,285 - INFO - Поиск событий для лиги: Испания. Примера Дивизион
+2025-10-03 05:36:45,333 - WARNING - Лига 'Испания. Примера Дивизион' не найдена
+2025-10-03 05:36:45,333 - INFO - Извлечено 0 событий для Испания. Примера Дивизион
+2025-10-03 05:36:45,334 - INFO - Пробуем альтернативный метод поиска...
+2025-10-03 05:36:45,334 - INFO - Используем альтернативный метод поиска событий
+2025-10-03 05:36:45,336 - INFO - Найдено всего событий на странице: 30
+2025-10-03 05:36:45,341 - INFO - После удаления дубликатов: 28 уникальных событий
+2025-10-03 05:36:45,342 - INFO - Кэш сохранен, ключи: ['football_20251003_05']
+2025-10-03 05:36:45,342 - INFO - Всего извлечено 28 уникальных событий
+2025-10-03 05:36:45,343 - INFO - Данные сохранены в data/json/football_events_20251003_053645.json
+2025-10-03 05:36:45,343 - INFO - Данные сохранены в data/csv/football_events_20251003_053645.csv
+2025-10-03 05:36:47,521 - INFO - WebDriver закрыт
+2025-10-04 02:14:45,665 - INFO - ====== WebDriver manager ======
+2025-10-04 02:14:46,400 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-04 02:15:47,726 - INFO - ====== WebDriver manager ======
+2025-10-04 02:15:48,390 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-04 02:15:48,774 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-04 02:15:49,137 - INFO - There is no [win64] chromedriver "141.0.7390.54" for browser google-chrome "141.0.7390" in cache
+2025-10-04 02:15:49,137 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-04 02:15:50,035 - INFO - WebDriver version 141.0.7390.54 selected
+2025-10-04 02:15:50,039 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/141.0.7390.54/win32/chromedriver-win32.zip
+2025-10-04 02:15:50,039 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/141.0.7390.54/win32/chromedriver-win32.zip
+2025-10-04 02:15:50,340 - INFO - Driver downloading response is 200
+2025-10-04 02:15:51,170 - INFO - Get LATEST chromedriver version for google-chrome
+2025-10-04 02:15:52,690 - INFO - Driver has been saved in cache [C:\Users\zxc\.wdm\drivers\chromedriver\win64\141.0.7390.54]
+2025-10-04 02:15:55,438 - INFO - WebDriver успешно настроен
+2025-10-04 02:15:55,450 - INFO - Кэш загружен, ключи: ['football_20251003_05']
+2025-10-04 02:15:55,450 - INFO - Начинаем парсинг новых данных...
+2025-10-04 02:15:55,450 - INFO - Переход в раздел футбола...
+2025-10-04 02:16:04,186 - INFO - Успешный переход в раздел футбола
+2025-10-04 02:16:04,186 - INFO - Раскрытие списка лиг...
+2025-10-04 02:16:07,198 - INFO - Найдено кнопок раскрытия (//div[contains(@class, 'expander')]): 0
+2025-10-04 02:16:07,207 - INFO - Найдено кнопок раскрытия (//div[contains(@class, 'chevron')]): 0
+2025-10-04 02:16:07,220 - INFO - Найдено кнопок раскрытия (//*[contains(@class, 'filter-component-expander')]): 48
+2025-10-04 02:16:11,613 - INFO - Найдено кнопок раскрытия (//*[contains(@class, 'table-component-expander')]): 35
+2025-10-04 02:16:20,003 - INFO - Раскрытие лиг завершено
+2025-10-04 02:16:20,092 - INFO - HTML сохранен в data/html/debug_page.html
+2025-10-04 02:16:20,206 - INFO - Поиск событий для лиги: Англия. Премьер-Лига
+2025-10-04 02:16:20,217 - INFO - Найдена лига: Англия. Премьер-Лига
+2025-10-04 02:16:20,218 - INFO - Извлечено 0 событий для Англия. Премьер-Лига
+2025-10-04 02:16:20,218 - INFO - Поиск событий для лиги: Испания. Примера Дивизион
+2025-10-04 02:16:20,269 - WARNING - Лига 'Испания. Примера Дивизион' не найдена
+2025-10-04 02:16:20,269 - INFO - Извлечено 0 событий для Испания. Примера Дивизион
+2025-10-04 02:16:20,269 - INFO - Пробуем альтернативный метод поиска...
+2025-10-04 02:16:20,269 - INFO - Используем альтернативный метод поиска событий
+2025-10-04 02:16:20,271 - INFO - Найдено всего событий на странице: 29
+2025-10-04 02:16:20,277 - INFO - После удаления дубликатов: 29 уникальных событий
+2025-10-04 02:16:20,278 - INFO - Кэш сохранен, ключи: ['football_20251003_05', 'football_20251004_02']
+2025-10-04 02:16:20,278 - INFO - Всего извлечено 29 уникальных событий
+2025-10-04 02:16:20,279 - INFO - Данные сохранены в data/json/football_events_20251004_021620.json
+2025-10-04 02:16:20,279 - INFO - Данные сохранены в data/csv/football_events_20251004_021620.csv
+2025-10-04 02:16:22,418 - INFO - WebDriver закрыт
